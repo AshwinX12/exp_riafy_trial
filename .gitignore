@@ -1,0 +1,51 @@
+# Dependencies, build output, and test artifacts
+node_modules/
+dist/
+dist-ssr/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+logs/
+*.log
+
+# Local configuration and editor files
+.env
+.env.*
+!.env.example
+*.local
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+
+# Private ledger data, browser profiles, and manually named exports
+.local-data/
+local-data/
+backups/
+exports/
+receipts/
+attachments/
+attachment-history/
+.browser-profile/
+browser-data/
+browser-profiles/
+IndexedDB/
+Local Storage/
+Session Storage/
+*.indexeddb.*
+*.ldb
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Backups and spreadsheet exports, including browser-numbered copies
+expense-manager-*.json
+backup.json
+backup-????-??-??*.json
+*.zip
+*.csv
